@@ -17,8 +17,13 @@
     "coursehub": "src/index.js"
   },
   "files": [
-    "src/"
+    "src/",
+    "data/"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OmarEhab262/coursehub-cli.git"
+  },
   "scripts": {
     "dev": "nodemon src/index.js",
     "start": "node src/index.js"
