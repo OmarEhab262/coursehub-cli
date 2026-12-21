@@ -1,0 +1,35 @@
+{
+  "name": "coursehub-cli",
+  "version": "1.0.0",
+  "description": "A command-line application for managing courses, tracking progress, and viewing statistics.",
+  "keywords": [
+    "cli",
+    "nodejs",
+    "course-management",
+    "commander",
+    "inquirer"
+  ],
+  "license": "MIT",
+  "author": "Omar Ehab",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "coursehub": "src/index.js"
+  },
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "chalk": "^6.0.1",
+    "commander": "^15.1.0",
+    "inquirer": "^16.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "nodemon": "^3.1.14"
+  }
+}
